@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Muhammad Faizan, AI agents, MCP servers and integrations">
+<style>text{font-family:Segoe UI,Helvetica,Arial,sans-serif}</style>
+<rect width="1200" height="300" rx="16" fill="#070b2e"/>
+<ellipse cx="940" cy="150" rx="200" ry="110" fill="none" stroke="#27306b"/>
+<path id="p0" d="M940 150L1131 183" stroke="#4a57a8" fill="none"/>
+<circle r="4" fill="#4fe3ff"><animateMotion dur="3s" begin="-0.0s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear"><mpath href="#p0"/></animateMotion></circle>
+<rect x="1087" y="169" width="88" height="28" rx="14" fill="#0e1545" stroke="#4a57a8"/><text x="1131" y="188" text-anchor="middle" font-size="13" fill="#e8eeff">OpenAI</text>
+<path id="p1" d="M940 150L984 257" stroke="#4a57a8" fill="none"/>
+<circle r="4" fill="#4fe3ff"><animateMotion dur="3s" begin="-0.5s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear"><mpath href="#p1"/></animateMotion></circle>
+<rect x="940" y="243" width="88" height="28" rx="14" fill="#0e1545" stroke="#4a57a8"/><text x="984" y="262" text-anchor="middle" font-size="13" fill="#e8eeff">Gemini</text>
+<path id="p2" d="M940 150L793 225" stroke="#4a57a8" fill="none"/>
+<circle r="4" fill="#4fe3ff"><animateMotion dur="3s" begin="-1.0s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear"><mpath href="#p2"/></animateMotion></circle>
+<rect x="749" y="211" width="88" height="28" rx="14" fill="#0e1545" stroke="#4a57a8"/><text x="793" y="230" text-anchor="middle" font-size="13" fill="#e8eeff">HubSpot</text>
+<path id="p3" d="M940 150L749 117" stroke="#4a57a8" fill="none"/>
+<circle r="4" fill="#4fe3ff"><animateMotion dur="3s" begin="-1.5s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear"><mpath href="#p3"/></animateMotion></circle>
+<rect x="705" y="103" width="88" height="28" rx="14" fill="#0e1545" stroke="#4a57a8"/><text x="749" y="122" text-anchor="middle" font-size="13" fill="#e8eeff">Zapier</text>
+<path id="p4" d="M940 150L896 43" stroke="#4a57a8" fill="none"/>
+<circle r="4" fill="#4fe3ff"><animateMotion dur="3s" begin="-2.0s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear"><mpath href="#p4"/></animateMotion></circle>
+<rect x="852" y="29" width="88" height="28" rx="14" fill="#0e1545" stroke="#4a57a8"/><text x="896" y="48" text-anchor="middle" font-size="13" fill="#e8eeff">Zoom</text>
+<path id="p5" d="M940 150L1087 75" stroke="#4a57a8" fill="none"/>
+<circle r="4" fill="#4fe3ff"><animateMotion dur="3s" begin="-2.5s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear"><mpath href="#p5"/></animateMotion></circle>
+<rect x="1043" y="61" width="88" height="28" rx="14" fill="#0e1545" stroke="#4a57a8"/><text x="1087" y="80" text-anchor="middle" font-size="13" fill="#e8eeff">NestJS</text>
+<circle cx="940" cy="150" r="32" fill="#e8eeff"/><text x="940" y="155" text-anchor="middle" font-size="15" font-weight="700" fill="#070b2e">MCP</text>
+<text x="60" y="132" font-size="48" font-weight="700" fill="#e8eeff">Muhammad Faizan</text>
+<text x="60" y="176" font-size="22" fill="#4fe3ff">Senior agentic AI developer</text>
+<text x="60" y="210" font-size="18" fill="#a9b4e6">Projects, employment and AI training</text>
+</svg>
